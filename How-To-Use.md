@@ -2,7 +2,7 @@
 Welcome to the documentation for the Witchcraft API! To begin with, it is highly recommended that you know how to code in c# and how to mod unity games, especially TOS2 (which this mod is made for). This wiki page documents every class in this library and the methods employed in each.
 
 # Managers
-This is the set of classes that help managed various things for modding needs. At the time of writing there are three manager classes. `AssetManager`, `LogManager` and `ModManager`.
+This is the set of classes that help managed various things for modding needs. At the time of writing there are three manager classes: `AssetManager`, `LogManager` and `ModManager`.
 
 ## `AssetManager`
 This class helps handle the assets that are contained within the mod that's using it. Currently it supports loading of the following file types: images (jpg and png), sounds (wav, mp3, ogg and raw), gifs, xmls (discussed later), text files (txt and log) and unity asset bundles (discussed later).\
