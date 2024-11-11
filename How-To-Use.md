@@ -9,9 +9,9 @@ This class helps handle the assets that are contained within the mod that's usin
 Witchcraft will fetch and load all assets of all mods registered within it after Salem Mod Loader has loaded all of the mods. After which it will execute the `PostLoad` action property (which by default is a blank method that does nothing). After execution each action on an individual mod level, Witchcraft will then execute and event action that involves all mods at once.
 
 The `AssetManager` class contained the following properties:
-- **Name**: The name of the mod that contains the assets, purely for organisation purposes.\
-- **Core**: The assembly of the mod that contains the assets, used to fetch required contained within the actual mod assembly (the .dll file generated for the mod).\
-- **BundleNames**: As the property name suggests, an array of strings that contain the names of any asset bundles shipped by the mod.\
-- **AssetLogs**: The `LogManager` attached to the mod, used mainly for debugging purposes when something goes wrong when loading an internal asset.\
-- **PostLoad**: An optional method either named `UponAssetsLoaded` or marked with the attribute of the same name in the mod's main class, used to execute actions after all of the mod's assets are loaded by Witchcraft.\
+- **Name**: The name of the mod that contains the assets, purely for organisation purposes.
+- **Core**: The assembly of the mod that contains the assets, used to fetch required contained within the actual mod assembly (the .dll file generated for the mod).
+- **BundleNames**: As the property name suggests, an array of strings that contain the names of any asset bundles shipped by the mod.
+- **AssetLogs**: The `LogManager` attached to the mod, used mainly for debugging purposes when something goes wrong when loading an internal asset.
+- **PostLoad**: An optional method either named `UponAssetsLoaded` or marked with the attribute of the same name in the mod's main class, used to execute actions after all of the mod's assets are loaded by Witchcraft.
 - **PostAllLoad**: An optional method either named `UponAllAssetsLoaded` or marked with the attribute of the same name in the mod's main class, used to execute actions after all of the assets from each mod are loaded by Witchcraft.
